@@ -7,7 +7,6 @@ The real repo is private. The code and the data belong to the client, so this on
 | | |
 |---|---|
 | **Role** | Sole developer: requirements with the client, architecture, build, deploy and support |
-| **Time** | 7 weeks since October 2026, 150+ commits |
 | **Users** | Owner, pump staff, warehouse, office, credit clients and the public |
 | **Status** | In production, deployed continuously |
 
